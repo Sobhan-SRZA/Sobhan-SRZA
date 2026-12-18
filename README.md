@@ -140,9 +140,20 @@ Here are the most important ones:
   <img src="https://streak-stats.demolab.com?user=Sobhan-SRZA&theme=black-ice&hide_border=true" height="150"/>
 </div>
 
-<div align="center">
-  <img src="" height="150"/>
-</div>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/main/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/main/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/main/github-contribution-grid-snake.svg"
+  />
+</picture>
 
 ---
 
