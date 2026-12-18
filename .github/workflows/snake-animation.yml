@@ -21,7 +21,6 @@ jobs:
 
       - uses: crazy-max/ghaction-github-pages@v2.1.3
         with:
-          target_branch: output
           build_dir: dist
           
         env:
