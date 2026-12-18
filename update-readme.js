@@ -20,10 +20,10 @@ function readme(repositorise) {
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/node.js+18.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/typescript-blue.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/python-blue.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/discord-bots.svg"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/node.js+18.svg"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/typescript-blue.svg"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/python-blue.svg"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/discord-bots.svg"/>
 </p>
 
 ---
@@ -82,20 +82,20 @@ My priority is always **clean architecture, maintainability, and performance** �
 
 ### 💻 Languages
 <p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/typescript-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/javascript-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/python-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/typescript-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/javascript-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/python-original.svg" height="36"/>
 </p>
 
 ### ⚙️ Backend & Tools
 <p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/nodejs-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/express-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/npm-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/nestjs-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/git-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/mongodb-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/sqlite-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nodejs-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/express-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/npm-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nestjs-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/git-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/mongodb-original.svg" height="36"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/sqlite-original.svg" height="36"/>
 </p>
 
 - Discord.js • Telegraf  
@@ -103,11 +103,11 @@ My priority is always **clean architecture, maintainability, and performance** �
 
 ### 🎨 Frontend
 <p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/html5-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/css3-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/tailwindcss-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/nextjs-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/images/icons/react-original.svg" height="32"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/html5-original.svg" height="32"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/css3-original.svg" height="32"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/tailwindcss-original.svg" height="32"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nextjs-original.svg" height="32"/>
+  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/react-original.svg" height="32"/>
 </p>
 
 Tailwind CSS • React (basic)
