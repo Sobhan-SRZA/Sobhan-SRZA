@@ -8,7 +8,6 @@
 </p>
 
 <p align="center">
-<<<<<<< HEAD
   <a href="https://srza.ir">
     <img src="https://img.shields.io/badge/Portfolio-srza.ir-6366f1?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
@@ -23,12 +22,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/Sobhan-SRZA?label=Followers&style=flat-square&color=6366f1"/>
   <img src="https://komarev.com/ghpvc/?username=Sobhan-SRZA&label=Profile%20Views&style=flat-square&color=6366f1"/>
-=======
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/node.js+18.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/typescript-blue.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/python-blue.svg"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/discord-bots.svg"/>
->>>>>>> 4371219176949e7a3a32d413d100b3a146d0c524
 </p>
 
 ---
@@ -136,48 +129,7 @@ Here are the most important ones:
 
 ---
 
-<<<<<<< HEAD
 ### 📊 GitHub Stats
-=======
-## 🧰 Tech Stack
-
-
-### 💻 Languages
-<p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/typescript-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/javascript-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/python-original.svg" height="36"/>
-</p>
-
-### ⚙️ Backend & Tools
-<p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nodejs-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/express-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/npm-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nestjs-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/git-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/mongodb-original.svg" height="36"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/sqlite-original.svg" height="36"/>
-</p>
-
-- Discord.js • Telegraf  
-- REST APIs • Webhooks  
-
-### 🎨 Frontend
-<p>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/html5-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/css3-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/tailwindcss-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/nextjs-original.svg" height="32"/>
-  <img src="https://raw.githubusercontent.com/Sobhan-SRZA/Sobhan-SRZA/refs/heads/main/assets/icons/react-original.svg" height="32"/>
-</p>
-
-Tailwind CSS • React (basic)
-
----
-
-## 📊 GitHub Activity
->>>>>>> 4371219176949e7a3a32d413d100b3a146d0c524
 
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Sobhan-SRZA&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" height="160"/>
